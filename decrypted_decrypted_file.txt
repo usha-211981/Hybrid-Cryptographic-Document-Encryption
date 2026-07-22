@@ -1,0 +1,3 @@
+SUCCESS! Your file has been decrypted.
+This is a demo of the decryption system.
+To enable real QR scanning, install: pip install pyzbar-win10
